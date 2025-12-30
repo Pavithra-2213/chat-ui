@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(120deg, #d0f0fd, #e5e5f7);
+}
+
+/* MAIN CONTAINER */
+.fb-chat-container {
+    display: flex;
+    height: 100vh;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* SIDEBAR */
+.fb-sidebar {
+    width: 25%;
+    background: #fff;
+    padding: 15px;
+    border-right: 1px solid #ccc;
+    overflow-y: auto;
+}
+
+.fb-sidebar h2 {
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.fb-friend {
+    padding: 12px;
+    background: #f0f2f5;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.fb-friend:hover {
+    background: #e1f0ff;
+}
+
+.fb-friend.active {
+    background: #4a90e2;
+    color: white;
+}
+
+/* CHAT AREA */
+.fb-chat-area {
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    background: #f7f7f7;
+}
+
+/* CHAT HEADER */
+.fb-chat-header {
+    padding: 15px;
+    background: #4a90e2;
+    color: white;
+    font-weight: 500;
+    border-radius: 0 0 15px 15px;
+}
+
+/* MESSAGES */
+.fb-messages {
+    flex: 1;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow-y: auto;
+}
+
+.fb-msg {
+    max-width: 65%;
+    padding: 12px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    line-height: 1.4;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.fb-msg.received {
+    background: #ffffff;
+    align-self: flex-start;
+}
+
+.fb-msg.sent {
+    background: #d0f0fd;
+    align-self: flex-end;
+}
+
+/* CHAT INPUT */
+.fb-chat-input {
+    display: flex;
+    padding: 10px;
+    background: #fff;
+    border-top: 1px solid #ccc;
+}
+
+.fb-chat-input input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.fb-chat-input button {
+    margin-left: 10px;
+    padding: 10px 18px;
+    border-radius: 20px;
+    border: none;
+    background: #4a90e2;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.fb-chat-input button:hover {
+    background: #357ab8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .fb-sidebar {
+        display: none;
+    }
+
+    .fb-chat-area {
+        width: 100%;
+    }
+
+    .fb-msg {
+        max-width: 80%;
+    }
+}
